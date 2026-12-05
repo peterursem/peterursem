@@ -9,19 +9,19 @@ You can learn more about me on my website: **[Ursem.ca](https://ursem.ca)**.
 Recently I've been tackling compressed sensing projects like my single pixel camera.
 
 ## 📝 Featured Experiences: 
-- My latest game, a jazz rhythm game for the Atari ST: **[In The Pocket](https://github.com/peterursem/InThePocket)**
+### 🎷 My latest game, a jazz rhythm game for the Atari ST: **[In The Pocket](https://github.com/peterursem/InThePocket)**
   - Written in M68K (Devpac) ASM and C89.
   - Developed an optimized raster engine in assembly
   - Arranged music for YM2149 PSG
-- My single pixel camera research project: **[Tessera](https://github.com/peterursem/tessera)**.
+### 📸 My single pixel camera research project: **[Tessera](https://github.com/peterursem/tessera)**.
   - Written in C
   - Graphics optimized in OpenGL
   - Automatic building for MacOS and Linux using CMake and GitHub actions
-- My photo editing tool for Staples: **[CardWizard.ca](https://cardwizard.ca)**. [(GitHub)](https://github.com/peterursem/CardWizard)
+### 🖼️ My photo editing tool for Staples: **[CardWizard.ca](https://cardwizard.ca)**. [(GitHub)](https://github.com/peterursem/CardWizard)
   - Written in JS, HTML, and CSS
   - Bundled in Webpack
   - Hosted serverlessly on Firebase, including login services with Firebase Auth
-- My personal website: **[Ursem.ca](https://ursem.ca)**. [(GitHub)](https://github.com/peterursem/ursem.ca)
+### 🌐 My personal website: **[Ursem.ca](https://ursem.ca)**. [(GitHub)](https://github.com/peterursem/ursem.ca)
   - Written in JS, HTML, and CSS
   - Bundled in Webpack, styled with Tailwind CSS
   - Hosted serverlessly on Firebase
